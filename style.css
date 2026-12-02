@@ -416,6 +416,7 @@ img { max-width: 100%; display: block; }
     margin-top: 3rem; padding: 1.5rem; border-radius: 16px;
     background: var(--tint);
 }
+.leadership + .leadership { margin-top: 1rem; }
 .leadership h3 { font-size: 1.0625rem; margin-bottom: 0.35rem; }
 .leadership p { font-size: var(--fs-sm); max-width: var(--measure); }
 
